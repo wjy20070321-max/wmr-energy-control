@@ -1,0 +1,32 @@
+function p = default_outer_controller_params(p)
+%DEFAULT_OUTER_CONTROLLER_PARAMS Add outer-loop design values to plant params.
+p.outer.Ts = 0.02;
+p.outer.k_v = 0.8;
+p.outer.k_lat = 1.8;
+p.outer.k_psi = 1.2;
+p.outer.v_max = 1.0;
+p.outer.yaw_rate_max = 2.0;
+p.outer.kp_wheel = 0.12;
+p.outer.ki_wheel = 0.8;
+p.outer.kinematic_gain = 0.18;
+p.outer.nmpc_gain = 0.22;
+p.outer.torque_limit = 3.0;
+p.outer.vdc_torque_scale = 0.10;
+p.outer.vdc_safe_threshold = 38.0;
+p.outer.mu_safe_threshold = 0.25;
+p.outer.robust_tightening = 0.18;
+p.outer.robust_torque_fraction = 0.85;
+p.outer.prediction_horizon = 3;
+p.outer.optimizer_iterations = 8;
+p.outer.candidate_delta = 0.12;
+p.outer.weight_track = 4.0;
+p.outer.weight_effort = 0.08;
+p.outer.weight_speed = 1.5;
+p.outer.weight_yaw = 0.5;
+p.outer.weight_energy = 0.8;
+p.outer.weight_slip = 8.0;
+p.outer.weight_robust = 1.2;
+p.outer.slip_deadband = 0.02;
+p.outer.evidence_label = "SIMULATED";
+p.outer.parameter_status = p.parameter_status;
+end
